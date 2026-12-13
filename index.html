@@ -16,11 +16,13 @@
 {
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
+  "@id": "https://thorathospital.in/#clinic",
   "name": "Thorat ENT & Eye Hospital",
   "url": "https://thorathospital.in/",
   "foundingDate": "1990",
   "alternateName": ["थोरात हॉस्पिटल", "Thorat Hospital, Karad"],
-  "description": "ENT (otolaryngology) consultation, diagnostic services, surgery and post-operative care, and eye consultation and in-clinic treatment, in Shaniwar Peth, Karad. Walk-in; no appointment needed.",
+  "description": "Walk-in ENT consultations and eye check-ups at the same hospital in Shaniwar Peth, Karad. Services include ENT diagnostics, surgery and follow-up, vision testing, glasses prescriptions and in-clinic eye treatment.",
+  "medicalSpecialty": ["https://schema.org/Otolaryngologic", "https://schema.org/Ophthalmology"],
   "telephone": "+91-98222-62629",
   "address": {
     "@type": "PostalAddress",
@@ -58,12 +60,18 @@
     {"@type": "MedicalProcedure", "name": "Removal of foreign bodies from the eye"}
   ],
   "employee": [
-    {"@type": "Physician", "name": "Dr. Ramesh V. Thorat", "medicalSpecialty": "Otolaryngologic",
-     "description": "ENT surgeon. MBBS (Solapur), DLO (Pune) and MNAMS (1990). In practice since 1990."},
-    {"@type": "Physician", "name": "Dr. Shruti Thorat", "medicalSpecialty": "Otolaryngologic",
-     "description": "ENT surgeon. MBBS from MUHS Nashik (Ahilyanagar), 2022. MS (ENT) from MUHS Nashik (Pune), 2026."},
-    {"@type": "Physician", "name": "Dr. Manisha Thorat",
-     "description": "Ophthalmologist. MBBS (Miraj); DOMS (Solapur), 1993."}
+    {"@type": "Person", "name": "Dr. Ramesh V. Thorat",
+     "alternateName": ["Dr. Ramesh Thorat", "डॉ. रमेश वि. थोरात"],
+     "jobTitle": "ENT surgeon", "workLocation": {"@id": "https://thorathospital.in/#clinic"},
+     "description": "MBBS (Solapur), DLO (Pune) and MNAMS (1990). In practice since 1990."},
+    {"@type": "Person", "name": "Dr. Shruti Thorat",
+     "alternateName": "डॉ. श्रुती थोरात",
+     "jobTitle": "ENT surgeon", "workLocation": {"@id": "https://thorathospital.in/#clinic"},
+     "description": "MBBS from MUHS Nashik (Ahilyanagar), 2022. MS (ENT) from MUHS Nashik (Pune), 2026."},
+    {"@type": "Person", "name": "Dr. Manisha Thorat",
+     "alternateName": "डॉ. सौ. मनिषा थोरात",
+     "jobTitle": "Ophthalmologist", "workLocation": {"@id": "https://thorathospital.in/#clinic"},
+     "description": "MBBS (Miraj); DOMS (Solapur), 1993."}
   ]
 }
 </script>
@@ -97,7 +105,8 @@
   .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
   .brand{flex-wrap:wrap;column-gap:.65rem}.brand-en{font-weight:700}.brand-mr{color:var(--slate);font-size:1.05rem}
   .brand-mark{flex:none}
-  .tel{font-weight:700;text-decoration:none;white-space:nowrap}
+  a[href^="tel:"]{white-space:nowrap}
+  .tel{font-weight:700;text-decoration:none}
   .tel span{color:var(--slate);font-weight:400;margin-right:.35rem}
 
   /* hero */
@@ -367,6 +376,11 @@
       <div lang="en">
         <details><summary><span>Do I need an appointment?<span class="faq-mr">अपॉइंटमेंट लागते का?</span></span></summary>
           <p>No. Come during working hours and you will be seen in order of arrival. To check that a particular doctor is in that day, call 98222 62629.</p></details>
+        <details>
+          <summary><span>Can I get both an ENT and an eye check-up at the same hospital?<span class="faq-mr" lang="mr">कान, नाक, घसा आणि डोळ्यांची तपासणी एकाच ठिकाणी होते का?</span></span></summary>
+          <p>Yes. Thorat ENT &amp; Eye Hospital in Karad offers both ENT consultations and eye examinations. Our evening hours are 5–8 pm, Monday to Saturday. To confirm that both specialists will be available when you visit, call <a href="tel:+919822262629">98222 62629</a>.</p>
+          <p class="faq-mr" lang="mr">होय. कराडमधील थोरात हॉस्पिटलमध्ये कान, नाक, घसा आणि डोळ्यांची तपासणी होते. सोमवार ते शनिवार सायंकाळी ५ ते रात्री ८ या वेळेतही येऊ शकता. तुम्ही याल तेव्हा दोन्ही तज्ज्ञ उपलब्ध असतील का, हे विचारण्यासाठी <a href="tel:+919822262629">९८२२२ ६२६२९</a> वर फोन करा.</p>
+        </details>
         <details><summary><span>Which doctor should I see?<span class="faq-mr">कोणत्या डॉक्टरांना भेटावे?</span></span></summary>
           <p>For ear, nose, throat, hearing, sinus, tonsil, voice or thyroid problems, see Dr. Ramesh Thorat or Dr. Shruti Thorat. For vision, glasses, red or painful eyes, or something in the eye, see Dr. Manisha Thorat.</p></details>
         <details><summary><span>Is ENT surgery done here?<span class="faq-mr">कान, नाक, घशाची शस्त्रक्रिया इथे होते का?</span></span></summary>
