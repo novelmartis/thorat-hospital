@@ -41,14 +41,16 @@
     {"@type": "MedicalProcedure", "name": "Ear surgery"},
     {"@type": "MedicalProcedure", "name": "Nasal septum surgery"},
     {"@type": "MedicalProcedure", "name": "Thyroid surgery"},
+    {"@type": "MedicalProcedure", "name": "Parotid surgery"},
+    {"@type": "MedicalProcedure", "name": "DCR (tear drainage surgery)"},
     {"@type": "MedicalProcedure", "name": "Eye examination, vision testing and glasses prescription"},
     {"@type": "MedicalProcedure", "name": "Removal of foreign bodies from the eye"}
   ],
   "employee": [
     {"@type": "Physician", "name": "Dr. Ramesh V. Thorat", "medicalSpecialty": "Otolaryngologic",
-     "description": "ENT surgeon. MBBS (Solapur); DORL (Pune); MNAMS (ENT), Pune, 1990. In practice since 1990."},
+     "description": "ENT surgeon. MBBS (Solapur), DLO (Pune) and MNAMS (1990). In practice since 1990."},
     {"@type": "Physician", "name": "Dr. Shruti Thorat", "medicalSpecialty": "Otolaryngologic",
-     "description": "ENT surgeon. MBBS (Ahilyanagar); MS (ENT), Pune, 2026."},
+     "description": "ENT surgeon. MBBS from MUHS Nashik (Ahilyanagar), 2022. MS (ENT) from MUHS Nashik (Pune), 2026."},
     {"@type": "Physician", "name": "Dr. Manisha Thorat",
      "description": "Ophthalmologist. MBBS (Miraj); DOMS (Solapur), 1993."}
   ]
@@ -83,9 +85,7 @@
   .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-top:.9rem;padding-bottom:.9rem}
   .brand{display:flex;align-items:center;gap:.65rem;text-decoration:none}
   .brand{flex-wrap:wrap;column-gap:.65rem}.brand-en{font-weight:700}.brand-mr{color:var(--slate);font-size:1.05rem}
-  .cross{width:1.1rem;height:1.1rem;flex:none;background:
-     linear-gradient(var(--kumkum),var(--kumkum)) center/34% 100% no-repeat,
-     linear-gradient(var(--kumkum),var(--kumkum)) center/100% 34% no-repeat}
+  .brand-mark{flex:none}
   .tel{font-weight:700;text-decoration:none;white-space:nowrap}
   .tel span{color:var(--slate);font-weight:400;margin-right:.35rem}
 
@@ -123,7 +123,6 @@
   h4{margin:1.2rem 0 .3rem;font-size:1rem;color:var(--slate);font-weight:500}
   .svc ul{margin:0;padding-left:1.1rem}
   .svc li{margin:.15rem 0}
-  .note{margin:1.2rem 0 0;color:var(--slate);font-size:1rem}
 
   .doctors{margin:0;padding:0;list-style:none}
   .doctors li{display:grid;grid-template-columns:minmax(14rem,1fr) 2fr;gap:.4rem 2rem;padding:1.4rem 0;border-top:1px solid var(--rule)}
@@ -158,9 +157,6 @@
   footer{background:var(--stone);padding:2rem 0 6rem;font-size:.95rem;color:var(--slate)}
   footer p{margin:.3rem 0;max-width:46rem}
 
-  /* placeholders to fill before publishing */
-  .todo{background:#fff1b8;outline:1px dashed #b88a00;padding:0 .3rem}
-
   .mobile-call{display:none}
   @media (max-width:52rem){
     body{font-size:1.0625rem}
@@ -181,7 +177,8 @@
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Thorat ENT &amp; Eye Hospital, home">
-      <span class="cross" aria-hidden="true"></span><span class="brand-en">Thorat ENT &amp; Eye Hospital</span><span class="mr brand-mr">थोरात हॉस्पिटल</span>
+      <img class="brand-mark" src="favicon.svg" width="22" height="22" alt="">
+      <span class="brand-en">Thorat ENT &amp; Eye Hospital</span><span class="mr brand-mr">थोरात हॉस्पिटल</span>
     </a>
     <a class="tel" href="tel:+919822262629" lang="en"><span>Call</span>98222 62629</a>
   </div>
@@ -236,6 +233,8 @@
             <li>Ear surgery</li>
             <li>Nasal septum surgery</li>
             <li>Thyroid surgery</li>
+            <li>Parotid surgery</li>
+            <li>DCR (tear drainage surgery)</li>
           </ul>
           <h4>After surgery</h4>
           <ul><li>Post-operative care and follow-up</li></ul>
@@ -250,7 +249,6 @@
             <li>Eye infections and red, watering or itchy eyes</li>
             <li>Removal of foreign bodies from the eye</li>
           </ul>
-          <p class="note">Eye surgery is not offered at present.</p>
         </div>
       </div>
     </div>
@@ -264,18 +262,18 @@
           <div class="who"><strong>Dr. Ramesh V. Thorat</strong><span class="mr" lang="mr">डॉ. रमेश वि. थोरात</span><span class="role">ENT surgeon</span></div>
           <dl>
             <dt>MBBS</dt><dd>Solapur</dd>
-            <dt>DORL</dt><dd>Pune</dd>
-            <dt>MNAMS (ENT)</dt><dd>Pune, 1990</dd>
+            <dt>DLO</dt><dd>Pune</dd>
+            <dt>MNAMS</dt><dd>1990</dd>
             <dt>In practice</dt><dd>Since 1990</dd>
-            <dt>Registration</dt><dd><span class="todo">Maharashtra Medical Council no. 60438 (confirm)</span></dd>
+            <dt>Registration</dt><dd>Maharashtra Medical Council no. 60438</dd>
           </dl>
         </li>
         <li>
           <div class="who"><strong>Dr. Shruti Thorat</strong><span class="mr" lang="mr">डॉ. श्रुती थोरात</span><span class="role">ENT surgeon</span></div>
           <dl>
-            <dt>MBBS</dt><dd>Ahilyanagar</dd>
-            <dt>MS (ENT)</dt><dd>Pune, 2026</dd>
-            <dt>Registration</dt><dd><span class="todo">Maharashtra Medical Council no. [ ]</span></dd>
+            <dt>MBBS</dt><dd>MUHS Nashik (Ahilyanagar), 2022</dd>
+            <dt>MS (ENT)</dt><dd>MUHS Nashik (Pune), 2026</dd>
+            <dt>Registration</dt><dd>Maharashtra Medical Council no. 2022/06/2479</dd>
           </dl>
         </li>
         <li>
@@ -283,7 +281,7 @@
           <dl>
             <dt>MBBS</dt><dd>Miraj</dd>
             <dt>DOMS</dt><dd>Solapur, 1993</dd>
-            <dt>Registration</dt><dd><span class="todo">Maharashtra Medical Council no. [ ]</span></dd>
+            <dt>Registration</dt><dd>Maharashtra Medical Council no. 65175</dd>
           </dl>
         </li>
       </ul>
@@ -327,13 +325,9 @@
         <details><summary><span>Which doctor should I see?<span class="faq-mr">कोणत्या डॉक्टरांना भेटावे?</span></span></summary>
           <p>For ear, nose, throat, hearing, sinus, tonsil, voice or thyroid problems, see Dr. Ramesh Thorat or Dr. Shruti Thorat. For vision, glasses, red or painful eyes, or something in the eye, see Dr. Manisha Thorat.</p></details>
         <details><summary><span>Is ENT surgery done here?<span class="faq-mr">कान, नाक, घशाची शस्त्रक्रिया इथे होते का?</span></span></summary>
-          <p>Yes, including sinus surgery (FESS), tonsil and adenoid surgery, ear surgery, nasal septum surgery and thyroid surgery, with post-operative care and follow-up. Whether you need surgery, and its risks, is discussed after examination.</p></details>
-        <details><summary><span>Is eye surgery done here?<span class="faq-mr">डोळ्यांची शस्त्रक्रिया इथे होते का?</span></span></summary>
-          <p>Not at present. Eye check-ups, vision testing, glasses prescriptions and in-clinic treatment, such as removing a foreign body from the eye, are available.</p></details>
+          <p>Yes, including sinus surgery (FESS), tonsil and adenoid surgery, ear surgery, nasal septum surgery, thyroid surgery, parotid surgery and DCR (tear drainage surgery), with post-operative care and follow-up. Whether you need surgery, and its risks, is discussed after examination.</p></details>
         <details><summary><span>What should I bring?<span class="faq-mr">सोबत काय आणावे?</span></span></summary>
           <p>Previous prescriptions, test reports or scans, a list of the medicines you take, and your glasses or hearing aid if you use one.</p></details>
-        <details><summary><span>Something has gone into my eye. What should I do first?<span class="faq-mr">डोळ्यात काही गेले तर आधी काय करावे?</span></span></summary>
-          <p>Don't rub the eye or try to pull out anything stuck in it. Rinse gently with clean water, then come in or go to the nearest hospital as soon as you can.</p></details>
       </div>
     </div>
   </section>
@@ -343,7 +337,7 @@
   <div class="wrap">
     <p><strong>Thorat ENT &amp; Eye Hospital</strong>, 463/3, Shaniwar Peth, Karad, Maharashtra 415110. Phone <a href="tel:+919822262629">98222 62629</a>.</p>
     <p>Factual information for patients, published in line with the National Medical Commission's Guidelines on Ethical Advertising and Public Communication (October 2026). It does not replace a consultation.</p>
-    <p>Last updated November 2026.</p>
+    <p>Last updated December 2026.</p>
   </div>
 </footer>
 
