@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thorat ENT &amp; Eye Hospital, Shaniwar Peth, Karad | थोरात हॉस्पिटल</title>
 <meta name="description" content="Thorat ENT &amp; Eye Hospital (थोरात हॉस्पिटल), 463/3 Shaniwar Peth, Karad. ENT consultation and surgery by Dr. Ramesh Thorat and Dr. Shruti Thorat; eye care by Dr. Manisha Thorat. Walk-in, Monday to Saturday, 10 am–3 pm and 5–8 pm.">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
@@ -121,6 +121,7 @@
   h3{margin:0 0 .1rem;font-size:1.35rem}
   .svc .mr{margin:0 0 1rem;color:var(--kumkum);font-size:1.15rem}
   h4{margin:1.2rem 0 .3rem;font-size:1rem;color:var(--slate);font-weight:500}
+  #ent-surgery{scroll-margin-top:1.5rem}
   .svc ul{margin:0;padding-left:1.1rem}
   .svc li{margin:.15rem 0}
 
@@ -160,15 +161,26 @@
   .mobile-call{display:none}
   @media (max-width:52rem){
     body{font-size:1.0625rem}
-    .hero{grid-template-columns:1fr;gap:2rem;padding-top:2.2rem}
+    .intro{display:grid;gap:2rem}
+    .hero{display:contents}
+    .hero-copy{padding:2.2rem 1.5rem 0}
+    .hero-fig{order:1;margin:0 1.5rem}
     .brand-mr{display:none}
     .hours .wrap{grid-template-columns:1fr}
     .services,.visit{grid-template-columns:1fr}
     .doctors li{grid-template-columns:1fr}
     .head{flex-direction:column;gap:0}
     .bar .tel{display:none}
-    .mobile-call{display:block;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:10;text-align:center;
+    .mobile-call:not([hidden]){display:block;position:fixed;left:.75rem;right:.75rem;bottom:.75rem;z-index:10;text-align:center;
       background:var(--kumkum);color:#fff;text-decoration:none;font-weight:700;padding:.9rem;border-radius:3px}
+  }
+  @media (max-width:24rem){
+    .intro{gap:1.5rem}
+    .hero-copy{padding-top:1.5rem}
+    .est{margin-bottom:.75rem}
+    .where{margin-bottom:1rem}
+    .hero-copy .actions{gap:.5rem}
+    .hero-copy .btn{font-size:1rem;padding-inline:.5rem}
   }
 </style>
 </head>
@@ -177,7 +189,7 @@
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Thorat ENT &amp; Eye Hospital, home">
-      <img class="brand-mark" src="favicon.svg" width="22" height="22" alt="">
+      <img class="brand-mark" src="favicon.svg?v=2" width="24" height="24" alt="">
       <span class="brand-en">Thorat ENT &amp; Eye Hospital</span><span class="mr brand-mr">थोरात हॉस्पिटल</span>
     </a>
     <a class="tel" href="tel:+919822262629" lang="en"><span>Call</span>98222 62629</a>
@@ -185,30 +197,32 @@
 </header>
 
 <main id="top">
-  <div class="wrap hero">
-    <div>
-      <h1>Thorat ENT &amp; Eye Hospital</h1>
-      <p class="h1-mr mr" lang="mr">थोरात हॉस्पिटल</p>
-      <p class="est">Est. 1990 <span class="mr" lang="mr">स्थापना १९९०</span></p>
-      <p class="where">Ear, nose and throat consultation and surgery, and eye care.<br>463/3, Shaniwar Peth, Karad.</p>
-      <div class="actions">
-        <a class="btn solid" href="tel:+919822262629">Call 98222 62629</a>
-        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=17.2751438,74.1812439">Get directions</a>
+  <div class="intro">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <h1>Thorat ENT &amp; Eye Hospital</h1>
+        <p class="h1-mr mr" lang="mr">थोरात हॉस्पिटल</p>
+        <p class="est">Est. 1990 <span class="mr" lang="mr">स्थापना १९९०</span></p>
+        <p class="where">Ear, nose and throat consultation and surgery, and eye care.<br>463/3, Shaniwar Peth, Karad.</p>
+        <div class="actions">
+          <a class="btn solid" href="tel:+919822262629">Call 98222 62629</a>
+          <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=17.2751438,74.1812439">Get directions</a>
+        </div>
       </div>
+      <figure class="hero-fig">
+        <img src="signboard.jpg" width="900" height="507"
+          alt="Hospital signboard in Marathi reading Thorat Hospital, listing ear, nose, throat and eye, with the names of Dr. Ramesh V. Thorat and Dr. Manisha Thorat">
+        <figcaption>The signboard at the gate.</figcaption>
+      </figure>
     </div>
-    <figure class="hero-fig">
-      <img src="signboard.jpg" width="900" height="507"
-        alt="Hospital signboard in Marathi reading Thorat Hospital, listing ear, nose, throat and eye, with the names of Dr. Ramesh V. Thorat and Dr. Manisha Thorat">
-      <figcaption>The signboard at the gate.</figcaption>
-    </figure>
-  </div>
 
-  <div class="hours">
-    <div class="wrap">
-      <p class="lead" lang="en">Walk in, no appointment needed</p>
-      <p lang="en">Monday to Saturday, 10 am–3 pm and 5–8 pm. Closed Sunday. Patients are seen in order of arrival.</p>
-      <p class="lead mr">अपॉइंटमेंटची गरज नाही</p>
-      <p class="mr">सोमवार ते शनिवार, सकाळी १० ते दुपारी ३ आणि सायंकाळी ५ ते रात्री ८. रविवारी बंद.</p>
+    <div class="hours">
+      <div class="wrap">
+        <p class="lead" lang="en">Walk in, no appointment needed</p>
+        <p lang="en">Monday to Saturday, 10 am–3 pm and 5–8 pm. Closed Sunday. Patients are seen in order of arrival.</p>
+        <p class="lead mr" lang="mr">अपॉइंटमेंटची गरज नाही</p>
+        <p class="mr" lang="mr">सोमवार ते शनिवार, सकाळी १० ते दुपारी ३ आणि सायंकाळी ५ ते रात्री ८. रविवारी बंद.</p>
+      </div>
     </div>
   </div>
 
@@ -226,7 +240,7 @@
             <li>Sinus problems, nasal blockage and allergies</li>
             <li>Throat infections, tonsillitis and voice problems</li>
           </ul>
-          <h4>Surgery</h4>
+          <h4 id="ent-surgery" tabindex="-1">Surgery</h4>
           <ul>
             <li>Functional endoscopic sinus surgery (FESS)</li>
             <li>Tonsil and adenoid surgery</li>
@@ -325,7 +339,7 @@
         <details><summary><span>Which doctor should I see?<span class="faq-mr">कोणत्या डॉक्टरांना भेटावे?</span></span></summary>
           <p>For ear, nose, throat, hearing, sinus, tonsil, voice or thyroid problems, see Dr. Ramesh Thorat or Dr. Shruti Thorat. For vision, glasses, red or painful eyes, or something in the eye, see Dr. Manisha Thorat.</p></details>
         <details><summary><span>Is ENT surgery done here?<span class="faq-mr">कान, नाक, घशाची शस्त्रक्रिया इथे होते का?</span></span></summary>
-          <p>Yes, including sinus surgery (FESS), tonsil and adenoid surgery, ear surgery, nasal septum surgery, thyroid surgery, parotid surgery and DCR (tear drainage surgery), with post-operative care and follow-up. Whether you need surgery, and its risks, is discussed after examination.</p></details>
+          <p>Yes. <a href="#ent-surgery">See the ENT surgeries we offer</a>.</p></details>
         <details><summary><span>What should I bring?<span class="faq-mr">सोबत काय आणावे?</span></span></summary>
           <p>Previous prescriptions, test reports or scans, a list of the medicines you take, and your glasses or hearing aid if you use one.</p></details>
       </div>
@@ -342,5 +356,14 @@
 </footer>
 
 <a class="mobile-call" href="tel:+919822262629" lang="en">Call 98222 62629</a>
+<script>
+  if ('IntersectionObserver' in window) {
+    const mobileCall = document.querySelector('.mobile-call');
+    const callObserver = new IntersectionObserver(([entry]) => {
+      mobileCall.hidden = entry.intersectionRatio >= 0.5;
+    }, {threshold: 0.5});
+    callObserver.observe(document.querySelector('.hero a[href^="tel:"]'));
+  }
+</script>
 </body>
 </html>
