@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thorat ENT &amp; Eye Hospital, Shaniwar Peth, Karad | थोरात हॉस्पिटल</title>
 <meta name="description" content="Thorat ENT &amp; Eye Hospital (थोरात हॉस्पिटल), 463/3 Shaniwar Peth, Karad. ENT consultation and surgery by Dr. Ramesh Thorat and Dr. Shruti Thorat; eye care by Dr. Manisha Thorat. Walk-in, Monday to Saturday, 10 am–3 pm and 5–8 pm.">
+<link rel="canonical" href="https://thorathospital.in/">
 <link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,9 +17,10 @@
   "@context": "https://schema.org",
   "@type": "MedicalClinic",
   "name": "Thorat ENT & Eye Hospital",
+  "url": "https://thorathospital.in/",
   "foundingDate": "1990",
   "alternateName": ["थोरात हॉस्पिटल", "Thorat Hospital, Karad"],
-  "description": "ENT (otolaryngology) consultation, surgery and post-operative care, and eye consultation and in-clinic treatment, in Shaniwar Peth, Karad. Walk-in; no appointment needed.",
+  "description": "ENT (otolaryngology) consultation, diagnostic services, surgery and post-operative care, and eye consultation and in-clinic treatment, in Shaniwar Peth, Karad. Walk-in; no appointment needed.",
   "telephone": "+91-98222-62629",
   "address": {
     "@type": "PostalAddress",
@@ -36,6 +38,15 @@
   ],
   "isAcceptingNewPatients": true,
   "availableService": [
+    {"@type": "MedicalProcedure", "name": "Removal of foreign bodies from the ear, nose or throat"},
+    {"@type": "MedicalProcedure", "name": "Assessment and management of facial nerve palsy"},
+    {"@type": "MedicalProcedure", "name": "Evaluation and management of vertigo"},
+    {"@type": "MedicalProcedure", "name": "Evaluation and management of nosebleeds (epistaxis)"},
+    {"@type": "MedicalTest", "name": "Diagnostic nasal endoscopy (DNE)"},
+    {"@type": "MedicalTest", "name": "Video laryngoscopy"},
+    {"@type": "MedicalTest", "name": "Pure tone audiometry (PTA)"},
+    {"@type": "MedicalTest", "name": "Otoendoscopy"},
+    {"@type": "MedicalTest", "name": "Microscopic ear examination"},
     {"@type": "MedicalProcedure", "name": "Functional endoscopic sinus surgery (FESS)"},
     {"@type": "MedicalProcedure", "name": "Tonsil and adenoid surgery"},
     {"@type": "MedicalProcedure", "name": "Ear surgery"},
@@ -119,7 +130,8 @@
   .services{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
   .svc{border-left:4px solid var(--haldi);padding-left:1.4rem}
   h3{margin:0 0 .1rem;font-size:1.35rem}
-  .svc .mr{margin:0 0 1rem;color:var(--kumkum);font-size:1.15rem}
+  .svc > .mr{margin:0 0 1rem;color:var(--kumkum);font-size:1.15rem}
+  .svc li .mr{display:block;color:var(--slate);font-size:1rem}
   h4{margin:1.2rem 0 .3rem;font-size:1rem;color:var(--slate);font-weight:500}
   #ent-surgery{scroll-margin-top:1.5rem}
   .svc ul{margin:0;padding-left:1.1rem}
@@ -239,6 +251,18 @@
             <li>Hearing loss</li>
             <li>Sinus problems, nasal blockage and allergies</li>
             <li>Throat infections, tonsillitis and voice problems</li>
+            <li>Removal of foreign bodies from the ear, nose or throat</li>
+            <li>Assessment and management of facial nerve palsy</li>
+            <li>Evaluation and management of vertigo</li>
+            <li>Evaluation and management of nosebleeds (epistaxis)</li>
+          </ul>
+          <h4>Diagnostic services</h4>
+          <ul>
+            <li>Diagnostic nasal endoscopy (DNE)</li>
+            <li>Video laryngoscopy</li>
+            <li>Pure tone audiometry (PTA)</li>
+            <li>Otoendoscopy</li>
+            <li>Microscopic ear examination</li>
           </ul>
           <h4 id="ent-surgery" tabindex="-1">Surgery</h4>
           <ul>
@@ -254,13 +278,20 @@
           <ul><li>Post-operative care and follow-up</li></ul>
         </div>
         <div class="svc">
-          <h3>Eye</h3>
-          <p class="mr">डोळे</p>
-          <h4>Consultation and in-clinic treatment</h4>
+          <h3>Eye check-ups and treatment</h3>
+          <p class="mr" lang="mr">डोळ्यांची तपासणी व उपचार</p>
+          <p>Dr. Manisha Thorat, ophthalmologist at Thorat Hospital in Shaniwar Peth, Karad, provides routine eye examinations and in-clinic treatment.</p>
+          <h4>Eye examination and vision testing</h4>
           <ul>
-            <li>Eye check-ups</li>
-            <li>Vision testing and glasses prescriptions</li>
-            <li>Eye infections and red, watering or itchy eyes</li>
+            <li>Routine eye check-ups</li>
+            <li>Vision testing and glasses prescriptions
+              <span class="mr" lang="mr">चष्म्याचा नंबर तपासणे</span>
+            </li>
+          </ul>
+          <h4>Consultation and treatment</h4>
+          <ul>
+            <li>Eye infections</li>
+            <li>Red, watering or itchy eyes</li>
             <li>Removal of foreign bodies from the eye</li>
           </ul>
         </div>
@@ -310,8 +341,8 @@
           <address>
             <strong>Thorat ENT &amp; Eye Hospital</strong><br>
             463/3, Shaniwar Peth<br>Karad, Maharashtra 415110<br>
-            Next to Shinde Hospital
-            <span class="mr">४६३/३, शनिवार पेठ, कराड ४१५११० (शिंदे हॉस्पिटलच्या शेजारी)</span>
+            Near Yashwantrao Chavan multipurpose hall
+            <span class="mr" lang="mr">४६३/३, शनिवार पेठ, कराड ४१५११० (यशवंतराव चव्हाण बहुउद्देशीय सभागृहाजवळ)</span>
           </address>
           <p><a class="tel" href="tel:+919822262629">98222 62629</a></p>
           <table aria-label="Working hours">
