@@ -231,7 +231,9 @@
         </div>
       </div>
       <figure class="hero-fig">
-        <img src="signboard.jpg" width="900" height="507"
+        <!-- Keep both JPEGs identical. If Pages serves an empty response, try the original URL once. -->
+        <img src="thorat-hospital-entrance.jpg" width="900" height="507"
+          onerror="this.onerror = null; this.src = 'signboard.jpg'"
           alt="Hospital signboard in Marathi reading Thorat Hospital, listing ear, nose, throat and eye, with the names of Dr. Ramesh V. Thorat and Dr. Manisha Thorat">
         <figcaption>The signboard at the gate.</figcaption>
       </figure>
